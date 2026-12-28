@@ -8,7 +8,7 @@
   --laranja: #fd5c04;
   --vermelho: #e30613;
   --azul: #214288;
-  --azulclaro: #4a74ce; 
+  --azulclaro: #2c54aa; 
   --sombra: #0000004d;
   --gradiente: linear-gradient(
     120deg,
@@ -19,16 +19,16 @@
   );
   --destaque:
     no-repeat
-    fixed
+    local
     radial-gradient(
       at 70% 100%,
       var(--azulclaro) 5%,
-      #00000000 40%
+      #00000000 20%
     ),
     radial-gradient(
       at 20% 10%,
       var(--azulclaro) 5%,
-      var(--azul) 40%,
+      var(--azul) 20%,
       var(--azul)
     )
 }
@@ -55,6 +55,10 @@ html, body {
 
 body {
   background-color: lightgray;
+}
+
+ul {
+  list-style-type: none;
 }
 
 #bwrapper {
@@ -131,7 +135,6 @@ nav ul.open {
 }
 
 nav li{
-  list-style-type: none;
   padding: 15px 0 15px;
 }
 
@@ -227,10 +230,8 @@ main p {
   margin: 0;
   padding: 0;
   gap: 5px;
-  list-style-type: none;
 
   column-rule: solid lightblue 1px;
-  list-style-type: none;
 }
 
 #hero li {
@@ -248,7 +249,11 @@ main p {
 /*Configuração de Footer*/
 
 footer {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
   flex: 0 0;
+  padding: .4em 0;
 
   text-align: center;
   color: white;
@@ -256,6 +261,65 @@ footer {
   box-shadow: 0 0 2px var(--sombra);
 }
 
+footer > div#fprimario {
+  display: flex;
+  flex-flow: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+
+  width: 100%;
+  max-width: 1080px;
+}
+
+footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+footer img.logo {
+  max-width: 60px;
+}
+
+footer a.social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 50%;
+
+  background-color: var(--azul);
+  border: 2px solid white;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+footer a.social:hover {
+  background-color: white;
+  border-color: var(--azul);
+}
+
+footer img.whitefilter {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+
+  filter: invert(100%) sepia(94%) saturate(0%) hue-rotate(37deg) brightness(110%) contrast(100%);
+  transition: filter 0.2s;
+}
+
+footer a.social:hover img.whitefilter {
+  filter: invert(23%) sepia(9%) saturate(6971%) hue-rotate(194deg) brightness(99%) contrast(97%);
+}
+
 footer p {
-  margin-bottom: 0;
+  font-size: small;
+  margin: 0;
 }
