@@ -68,8 +68,15 @@ ul {
   min-height: 100%;
 }
 
+h1, h2, p {
+  overflow-wrap: break-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
 p {
   margin-bottom: 1em;
+  line-height: 1.5em;
 }
 
 /*Configuração de header*/
@@ -192,6 +199,16 @@ main h2 {
 
 main p {
   text-align: justify;
+  text-indent: 2em;
+}
+
+main a {
+  color: var(--laranja);
+  font-weight: bold;
+}
+
+main a:hover {
+  text-decoration: none;
 }
 
 /*Hero*/
