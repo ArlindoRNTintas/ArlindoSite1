@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+@media (max-width: 340px) {
+  #hero ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 601px) {
+
+  header h1 {
+    margin-right: 30px;
+  }
+
+  header nav {
+    flex: 1 1 auto;
+    justify-content: center;
+
+    width: auto;
+  }
+
+  span#hamburger {
+    display: none;
+  }
+
+  nav ul, nav ul.open {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: auto;
+    position: static;
+
+    width: 100%;
+    background-color: #00000000;
+  }
+
+  nav li {
+    margin: 0 20px;
+  }
+
+  #backdrop, #backdrop.open {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  #hero ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
