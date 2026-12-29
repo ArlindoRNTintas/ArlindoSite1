@@ -6,7 +6,7 @@
     <title>Arlindo RN Tintas | Distribuidora Exclusiva HidroTintas Em Todo o RN</title>
     <link rel="shortcut icon" href="imgs/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/amsipro.css" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu,light_mode,dark_mode" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu,menu_open,light_mode,dark_mode" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/media-queries.css">
   </head>
@@ -23,7 +23,8 @@
                 class="logo"
             /></a>
           </h1>
-          <span class="material-symbols-outlined size-30" id="hamburger" onclick="toggleMenu()">menu</span>
+          <span class="material-symbols-outlined size-30" id="hamburguer" onclick="openMenu()">menu</span>
+          <span class="material-symbols-outlined size-30 closed" id="hamopen" onclick="closeMenu()">menu_open</span>
           <nav>
             <ul>
               <li><a href="#quem-somos">Quem Somos</a></li>
@@ -37,6 +38,8 @@
       </header>
       
       <div id="backdrop" onclick="closeMenu()"></div>
+
+      <!--Fim de Header-->
 
       <main>
         <section id="hero">
@@ -54,7 +57,7 @@
               <li><strong>11</strong> Vendedores regionais</li>
               <li><strong>100%</strong> Do estado coberto com frota própria</li>
           </ul>
-        </section> <!--Fim do hero-->
+        </section> <!--Fim de Hero-->
 
         <section id="quem-somos">
           <h2>A força da HidroTintas com a alma potiguar</h2>
@@ -67,45 +70,76 @@
           <p>
             Nossa operação conta com <strong> depósitos próprios amplos, ventilados e rigorosamente livres de umidade </strong>, assegurando a estabilidade química de cada lote. Com frota própria modernizada e processos informatizados de televendas e logística, chegamos com agilidade e pontualidade em qualquer cidade potiguar.
           </p>
-        </section>  <!--Fim do Quem Somos-->
+        </section>  <!--Fim de Quem Somos-->
 
         <section id="produtos">
           <h2>Produtos</h2>
           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur voluptatum nisi a, quae ducimus deserunt ab veniam quibusdam natus id ea odit commodi dolorem. Cumque ad doloremque fugiat molestias a. Lorem ipsum dolor sit amet consectetur adipisicing elit. A deserunt inventore aliquam iste impedit suscipit amet. Sunt perferendis nobis accusantium sint fugiat eius dolorum rem quibusdam aliquam asperiores. Eligendi, ut.</p>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam sit distinctio itaque dicta consequatur perspiciatis, accusantium nostrum voluptas? Provident necessitatibus est amet velit numquam iusto alias quis molestiae consequatur quibusdam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum mollitia nesciunt, aliquam sapiente voluptatum, ipsa nobis eos reiciendis repudiandae, voluptate illo optio minus laboriosam nam placeat similique earum eveniet ex.</p>
-        </section>
+        </section> <!--Fim de Produtos-->
 
         <section id="onde-estamos">
-          <h2>Onde Estamos</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur voluptatum nisi a, quae ducimus deserunt ab veniam quibusdam natus id ea odit commodi dolorem. Cumque ad doloremque fugiat molestias a. Lorem ipsum dolor sit amet consectetur adipisicing elit. A deserunt inventore aliquam iste impedit suscipit amet. Sunt perferendis nobis accusantium sint fugiat eius dolorum rem quibusdam aliquam asperiores. Eligendi, ut.</p>
-          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam sit distinctio itaque dicta consequatur perspiciatis, accusantium nostrum voluptas? Provident necessitatibus est amet velit numquam iusto alias quis molestiae consequatur quibusdam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum mollitia nesciunt, aliquam sapiente voluptatum, ipsa nobis eos reiciendis repudiandae, voluptate illo optio minus laboriosam nam placeat similique earum eveniet ex.</p>
-        </section>
+          <h2>3 Unidades Estratégicas no RN</h2>
+          <div id="mapswrapper">
+            <div class="mapa">
+              <div class="maploc">
+                <h3 class="unidade">Matriz Alecrim - Natal ZL</h3>
+                <p class="endereco">R. dos Paianazes, 1648</p>
+              </div>
+              <div class="divmapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.3910661163313!2d-35.224017599999996!3d-5.8003143999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b3aaadc45f1f83%3A0xc7b4ada03a6a5f01!2sArlindo%20RN%20Tintas%20-%20Matriz!5e0!3m2!1spt-BR!2sbr!4v1798565703044!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="mapframe"></iframe>
+              </div>
+            </div> <!--Fim Matriz-->
+
+            <div class="mapa">
+              <div class="maploc">
+              <h3 class="unidade">Emaús - Parnamirim</h3>
+              <p class="endereco">Av. Rio Taborda, 01</p>
+            </div>
+            <div class="divmapa">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3968.755223023379!2d-35.25303512547323!3d-5.8899747579857875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b25730d5335187%3A0xfe76e2323213e22d!2sArlindo%20RN%20Tintas%20-%20Parnamirim!5e0!3m2!1spt-BR!2sbr!4v1798565735731!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="mapframe"></iframe>
+            </div>
+          </div> <!--Fim Parnamirim-->
+
+
+            <div class="mapa">
+              <div class="maploc">
+                <h3 class="unidade">Igapó - Natal ZN</h3>
+                <p class="endereco">Av. Paraíso, 477</p>
+              </div>
+              <div class="divmapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.6210473694687!2d-35.27550922547487!3d-5.76754265694273!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b3abd62206daf7%3A0xb8afd35eef9c2a56!2sArlindo%20RN%20Tintas%20-%20Igap%C3%B3!5e0!3m2!1spt-BR!2sbr!4v1798565761988!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="mapframe"></iframe>
+              </div>
+            </div> <!--Fim Igapó-->
+          </div> <!--Fim do mapswrapper-->
+
+        </section> <!--Fim de Onde Estamos-->
 
         <section id="representantes">
           <h2>Representantes</h2>
           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur voluptatum nisi a, quae ducimus deserunt ab veniam quibusdam natus id ea odit commodi dolorem. Cumque ad doloremque fugiat molestias a. Lorem ipsum dolor sit amet consectetur adipisicing elit. A deserunt inventore aliquam iste impedit suscipit amet. Sunt perferendis nobis accusantium sint fugiat eius dolorum rem quibusdam aliquam asperiores. Eligendi, ut.</p>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam sit distinctio itaque dicta consequatur perspiciatis, accusantium nostrum voluptas? Provident necessitatibus est amet velit numquam iusto alias quis molestiae consequatur quibusdam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum mollitia nesciunt, aliquam sapiente voluptatum, ipsa nobis eos reiciendis repudiandae, voluptate illo optio minus laboriosam nam placeat similique earum eveniet ex.</p>
-        </section>
+        </section> <!--Fim de Representantes-->
 
         <section id="contatos">
           <h2>Contatos</h2>
           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur voluptatum nisi a, quae ducimus deserunt ab veniam quibusdam natus id ea odit commodi dolorem. Cumque ad doloremque fugiat molestias a. Lorem ipsum dolor sit amet consectetur adipisicing elit. A deserunt inventore aliquam iste impedit suscipit amet. Sunt perferendis nobis accusantium sint fugiat eius dolorum rem quibusdam aliquam asperiores. Eligendi, ut.</p>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam sit distinctio itaque dicta consequatur perspiciatis, accusantium nostrum voluptas? Provident necessitatibus est amet velit numquam iusto alias quis molestiae consequatur quibusdam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum mollitia nesciunt, aliquam sapiente voluptatum, ipsa nobis eos reiciendis repudiandae, voluptate illo optio minus laboriosam nam placeat similique earum eveniet ex.</p>
-        </section>
+        </section> <!--Fim de Contatos-->
       </main>
 
       <footer>
         <div id="fprimario">
           <img src="imgs/a-arlindo.svg" alt="Logo Arlindo menor" class="logo">
           <ul>
-            <li><a href="https://www.instagram.com/arlindorntintas/" target="_blank" class="social"><img src="imgs/ico/brand-instagram.svg" alt="Instagram" class="whitefilter"></a></li>
-            <li><a href="https://www.facebook.com/profile.php?id=61578619040697" target="_blank" class="social"><img src="imgs/ico/brand-facebook.svg" alt="Facebook" class="whitefilter"></a></li>
-            <li><a href="https://www.youtube.com/@ArlindoRNTintas" target="_blank" class="social"><img src="imgs/ico/brand-youtube.svg" alt="YouTube" class="whitefilter"></a></li>
-            <li><a href="imgs/ico/brand-linkedin.svg" target="_blank" class="social"><img src="imgs/ico/brand-linkedin.svg" alt="LinkedIn" class="whitefilter"></a></li>
-            <li><a href="imgs/ico/brand-tiktok.svg" target="_blank" class="social"><img src="imgs/ico/brand-tiktok.svg" alt="TikTok" class="whitefilter"></a></li>
+            <li><a href="https://www.instagram.com/arlindorntintas/" target="_blank" class="social"><img src="imgs/ico/instagram.svg" alt="Instagram" class="filter"></a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61578619040697" target="_blank" class="social"><img src="imgs/ico/facebook.svg" alt="Facebook" class="filter"></a></li>
+            <li><a href="https://www.youtube.com/@ArlindoRNTintas" target="_blank" class="social"><img src="imgs/ico/youtube.svg" alt="YouTube" class="filter"></a></li>
+            <li><a href="https://www.linkedin.com/company/arlindo-rn-tintas/" target="_blank" class="social"><img src="imgs/ico/linkedin.svg" alt="LinkedIn" class="filter"></a></li>
+            <li><a href="https://www.tiktok.com/@arlindorntintas" target="_blank" class="social"><img src="imgs/ico/tiktok.svg" alt="TikTok" class="filter"></a></li>
             
           </ul>
-        </div> <!--Fim da Footer Primário-->
+        </div> <!--Fim do Footer Primário-->
 
         <div id="fsecundario">
           <strong>
@@ -113,7 +147,7 @@
           </strong>
         </div>
       </footer>
-    </div>
+    </div> <!--Fim do Footer Secundário-->
 
     <script src="js/script.js"></script>
 

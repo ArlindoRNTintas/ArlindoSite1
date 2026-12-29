@@ -6,6 +6,7 @@
   --amsi: "amsipro", Helvetica, Arial, sans-serif;
   --amarelo: #f28c00;
   --laranja: #fd5c04;
+  --laranjaescuro: #bb4303;
   --vermelho: #e30613;
   --azul: #214288;
   --azulclaro: #2c54aa; 
@@ -112,9 +113,21 @@ header h1, header img {
   max-height: 50px;
 }
 
-span#hamburger {
+span#hamburguer, span#hamopen {
   display: block;
   color: white;
+}
+
+span#hamburguer:hover, span#hamopen:hover {
+  cursor: pointer;
+}
+
+span#hamburguer.open {
+  display: none;
+}
+
+span#hamopen.closed {
+  display: none;
 }
 
 header nav{
@@ -152,11 +165,9 @@ nav a {
   font-weight: bold;
 }
 
-span#hamburger:hover, nav a:hover {
-  cursor: pointer;
-  translate: -1% -5%;
-  text-shadow: 2px 2px 2px var(--sombra);
-  transition: translate .07s, text-shadow .07s;
+nav a:hover {
+  text-decoration: underline;
+  transition: text-decoration 0,7s;
 } 
 
 #backdrop {
@@ -263,6 +274,48 @@ main a:hover {
   font-size: 2em;
 }
 
+/*Configurações de Mapas*/
+
+div#mapswrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+div.mapa {
+  flex: 1 1 100%;
+  border-radius: 20px;
+  gap: 0;
+  overflow: hidden;
+
+  width: 100%;
+  outline: 2px darkgray solid;
+}
+
+div.maploc {
+  display: flex;
+  background-color: darkgray;
+  padding: 5px;
+}
+
+h3.unidade, p.endereco {
+  margin: 0 10px;
+  text-indent: 0;
+}
+
+p.endereco {
+  color: var(--laranjaescuro);
+  font-size: small;
+}
+
+iframe.mapframe {
+  display: block;
+  border: 0;
+  width: 100%;
+}
+
 /*Configuração de Footer*/
 
 footer {
@@ -322,7 +375,7 @@ footer a.social:hover {
   border-color: var(--azul);
 }
 
-footer img.whitefilter {
+footer img.filter {
   display: block;
   width: 20px;
   height: 20px;
@@ -332,7 +385,7 @@ footer img.whitefilter {
   transition: filter 0.2s;
 }
 
-footer a.social:hover img.whitefilter {
+footer a.social:hover img.filter {
   filter: invert(23%) sepia(9%) saturate(6971%) hue-rotate(194deg) brightness(99%) contrast(97%);
 }
 

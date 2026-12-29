@@ -24,7 +24,7 @@
     width: auto;
   }
 
-  span#hamburger {
+  span#hamburguer, span#hamopen {
     display: none;
   }
 
@@ -47,4 +47,10 @@
   #backdrop, #backdrop.open {
     display: none;
   }
+
+  div#mapswrapper {
+  display: flex;
+  flex-flow: row;
+  align-items: stretch;
+}
 }
